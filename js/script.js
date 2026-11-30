@@ -299,26 +299,26 @@ const facultyProfiles = [
     "sourceRow": 19,
     "generated": true
   },
-  // {
-  //   "id": "jugnu",
-  //   "name": "Mr. Aneesh",
-  //   "role": "Assistant Professor",
-  //   "qualification": "M.Sc. Nursing",
-  //   "specialisation": "Mantel Health Nursing",
-  //   "experience": "2 Year",
-  //   "metrics": [
-  //     { "label": "Publications (Present University)", "value": "" },
-  //     { "label": "Overall Publications", "value": "" }
-  //   ],
-  //   "achievement": "2",
-  //   "research": "2",
-  //   "joined": "10-06-2026",
-  //   "appointment": "Permanent",
-  //   "department": "Nims Nursing College",
-  //   "portrait": "images/sandeep-kalrawana-nur-facu.webp",
-  //   "sourceRow": 24,
-  //   "generated": true
-  // },
+  {
+    "id": "jugnu",
+    "name": "Mr. Aneesh",
+    "role": "Assistant Professor",
+    "qualification": "M.Sc. Nursing",
+    "specialisation": "Mantel Health Nursing",
+    "experience": "2 Year",
+    "metrics": [
+      { "label": "Publications (Present University)", "value": "" },
+      { "label": "Overall Publications", "value": "" }
+    ],
+    "achievement": "2",
+    "research": "2",
+    "joined": "10-06-2026",
+    "appointment": "Permanent",
+    "department": "Nims Nursing College",
+    "portrait": "images/sandeep-kalrawana-nur-facu.webp",
+    "sourceRow": 24,
+    "generated": true
+  },
   // {
   //   "id": "mayuri",
   //   "name": "Ms. Monika Ladawat",
