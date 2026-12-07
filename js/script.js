@@ -2775,6 +2775,33 @@ const facultyProfiles = [
     update();
   }
 
+
+
+
+  // Muted, looping background video on the centre card (original card only, not the slider copies).
+  function initMainStoryAutoplay() {
+    document.querySelectorAll('.main-story[data-yt]:not([data-story-copy])').forEach(btn => {
+      const id = btn.dataset.yt;
+      const io = new IntersectionObserver(([e]) => {
+        if (!e.isIntersecting) return;
+        io.disconnect();
+        const f = document.createElement('iframe');
+        f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=1&loop=1&playlist=${id}&controls=0&playsinline=1&rel=0&modestbranding=1&disablekb=1&iv_load_policy=3`;
+        f.allow = 'autoplay; encrypted-media';
+        f.title = btn.getAttribute('aria-label');
+        f.tabIndex = -1;
+        f.setAttribute('aria-hidden', 'true');
+        f.addEventListener('load', () => {
+          btn.classList.add('is-playing');
+          btn.querySelector('img').style.opacity = 0;
+        });
+        btn.appendChild(f);
+      }, { threshold: 0.4 });
+      io.observe(btn);
+    });
+  }
+
+
   // Initialize after the document is parsed (script is deferred).
   initResponsiveApplicationSection();
   initApplicationForm();
@@ -2792,7 +2819,8 @@ const facultyProfiles = [
   initAchievementGallery();
   initPlacementStories();
   initInternshipRotators();
-  initStoryCarousels();
+  initStoryCarousels();      // featured-stories + story-thumbnails: auto-scroll, mouse drag, mobile swipe
+  initMainStoryAutoplay();   // must run after initStoryCarousels so copies are skipped
   initPlacementHighlights();
   initCountUpNumbers();
 })();
