@@ -2114,7 +2114,7 @@
               <!-- End Student Achievements -->
 
               <!-- Programmes -->
-              <section aria-labelledby="programmes-title" class="programmes section-space" id="programmes">
+              <!-- <section aria-labelledby="programmes-title" class="programmes section-space" id="programmes">
                      <div class="content-width">
                             <div class="programme-heading">
                                    <div class="programme-heading-copy">
@@ -2133,7 +2133,7 @@
                             </div>
 
                             <div class="programme-category">
-      <!-- <h3 class="programme-category-title"></h3> -->
+      
       <div aria-labelledby="mba-programmes-title" class="programme-panel" role="group">
        <h4 class="programme-panel-title text-danger" id="mba-programmes-title">Undergraduate Programs</h4>
      <ul aria-label="Explore all MBA programmes" class="programme-outline-list">
@@ -2158,7 +2158,152 @@
                             
                             
                      </div>
-              </section>
+              </section> -->
+
+              <section aria-labelledby="programmes-title" class="programmes section-space py-5" id="programmes">
+  <div class="content-width container">
+
+    <!-- Heading -->
+    <div class="programme-heading row align-items-center g-4 mb-4">
+      <div class="programme-heading-copy col-lg-6">
+        <div class="programme-heading-title d-flex align-items-center gap-3">
+          <svg aria-hidden="true" class="programme-heading-arrow" viewBox="0 0 64 40"><path d="M2 20h54M39 3l17 17-17 17"></path></svg>
+          <h2 class="simple-heading mb-0" id="programmes-title">Find Your <span>Programme</span></h2>
+        </div>
+        <p class="mt-2 mb-0">Discover the right path for your future.</p>
+      </div>
+      <div class="col-lg-6 text-lg-end">
+        <img alt="Pooja Das pointing to the programme options" class="programme-heading-graduate img-fluid" decoding="async" height="1001" loading="lazy" src="images/pooja-das-law-programme-guide.webp" width="1572">
+      </div>
+    </div>
+
+    <!-- Filter (radio buttons + CSS, bina JS) -->
+    <input class="pg-radio" type="radio" name="pg-filter" id="pg-all" checked>
+    <input class="pg-radio" type="radio" name="pg-filter" id="pg-ug">
+    <input class="pg-radio" type="radio" name="pg-filter" id="pg-pg">
+    <input class="pg-radio" type="radio" name="pg-filter" id="pg-dip">
+
+    <div class="pg-filter d-flex gap-2 mb-4" role="group" aria-label="Filter programmes by level">
+      <label for="pg-all">All programmes</label>
+      <label for="pg-ug">Undergraduate</label>
+      <label for="pg-pg">Post Graduate</label>
+      <label for="pg-dip">Diploma</label>
+    </div>
+
+    <!-- NOTE: duration / eligibility apne prospectus se verify kar lein -->
+    <div class="pg-grid">
+
+      <div class="pg-item pg-ug">
+        <!-- Har card ka apna checkbox (unique id) — isliye sirf yahi card khulega -->
+        <input class="pg-toggle-input" type="checkbox" id="pg-more-bsc">
+        <article class="card pg-card h-100">
+          <div class="card-body p-4 d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+              <span class="pg-icon" aria-hidden="true">🎓</span>
+              <span class="badge pg-level">Undergraduate</span>
+            </div>
+            <h3 class="h5 fw-bold mb-2">B.Sc. Nursing</h3>
+            <p class="text-body-secondary small mb-3">Full nursing degree with clinical care, community health and hospital practice.</p>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="pg-chip">4 years</span><span class="pg-chip">Degree</span>
+            </div>
+            <div class="mt-auto d-flex gap-2">
+              <label class="pg-more-btn" for="pg-more-bsc">View details <span aria-hidden="true">+</span></label>
+              <a href="#enquire" class="btn pg-btn flex-grow-1">Enquire now</a>
+            </div>
+          </div>
+
+          <!-- Details panel: card ke andar slide hota hai, card ki height nahi badalti -->
+          <div class="pg-panel">
+            <div class="d-flex justify-content-between align-items-start gap-3 mb-3">
+              <h4 class="h6 fw-bold mb-0">B.Sc. Nursing details</h4>
+              <label class="pg-close" for="pg-more-bsc" aria-label="Close details">&times;</label>
+            </div>
+            <dl class="pg-dl small mb-0">
+              <dt>Duration</dt><dd>4 years</dd>
+              <dt>Eligibility</dt><dd>10+2 with PCB &amp; English</dd>
+              <dt>Career</dt><dd>Staff nurse, nursing officer, higher studies</dd>
+            </dl>
+            <a href="#enquire" class="btn pg-btn w-100 mt-auto">Enquire about B.Sc. Nursing</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="pg-item pg-pg">
+        <!-- Har card ka apna checkbox (unique id) — isliye sirf yahi card khulega -->
+        <input class="pg-toggle-input" type="checkbox" id="pg-more-npcc">
+        <article class="card pg-card h-100">
+          <div class="card-body p-4 d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+              <span class="pg-icon" aria-hidden="true">🩺</span>
+              <span class="badge pg-level">Post Graduate</span>
+            </div>
+            <h3 class="h5 fw-bold mb-2">Nurse Practitioner in Critical Care <span class="fw-normal text-body-secondary">(NPCC)</span></h3>
+            <p class="text-body-secondary small mb-3">Advanced training to manage critically ill patients in ICUs.</p>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="pg-chip">2 years</span><span class="pg-chip">Residency</span>
+            </div>
+            <div class="mt-auto d-flex gap-2">
+              <label class="pg-more-btn" for="pg-more-npcc">View details <span aria-hidden="true">+</span></label>
+              <a href="#enquire" class="btn pg-btn flex-grow-1">Enquire now</a>
+            </div>
+          </div>
+
+          <!-- Details panel: card ke andar slide hota hai, card ki height nahi badalti -->
+          <div class="pg-panel">
+            <div class="d-flex justify-content-between align-items-start gap-3 mb-3">
+              <h4 class="h6 fw-bold mb-0">NPCC details</h4>
+              <label class="pg-close" for="pg-more-npcc" aria-label="Close details">&times;</label>
+            </div>
+            <dl class="pg-dl small mb-0">
+              <dt>Duration</dt><dd>2 years</dd>
+              <dt>Eligibility</dt><dd>B.Sc. Nursing + registered nurse with experience</dd>
+              <dt>Career</dt><dd>ICU nurse practitioner, critical care specialist</dd>
+            </dl>
+            <a href="#enquire" class="btn pg-btn w-100 mt-auto">Enquire about NPCC</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="pg-item pg-dip">
+        <!-- Har card ka apna checkbox (unique id) — isliye sirf yahi card khulega -->
+        <input class="pg-toggle-input" type="checkbox" id="pg-more-gnm">
+        <article class="card pg-card h-100">
+          <div class="card-body p-4 d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+              <span class="pg-icon" aria-hidden="true">🤱</span>
+              <span class="badge pg-level">Diploma</span>
+            </div>
+            <h3 class="h5 fw-bold mb-2">General Nursing &amp; Midwifery <span class="fw-normal text-body-secondary">(GNM)</span></h3>
+            <p class="text-body-secondary small mb-3">Hands-on training in general nursing, midwifery and patient care.</p>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="pg-chip">3 years</span><span class="pg-chip">Diploma</span>
+            </div>
+            <div class="mt-auto d-flex gap-2">
+              <label class="pg-more-btn" for="pg-more-gnm">View details <span aria-hidden="true">+</span></label>
+              <a href="#enquire" class="btn pg-btn flex-grow-1">Enquire now</a>
+            </div>
+          </div>
+
+          <!-- Details panel: card ke andar slide hota hai, card ki height nahi badalti -->
+          <div class="pg-panel">
+            <div class="d-flex justify-content-between align-items-start gap-3 mb-3">
+              <h4 class="h6 fw-bold mb-0">GNM details</h4>
+              <label class="pg-close" for="pg-more-gnm" aria-label="Close details">&times;</label>
+            </div>
+            <dl class="pg-dl small mb-0">
+              <dt>Duration</dt><dd>3 years</dd>
+              <dt>Eligibility</dt><dd>10+2 pass with English (Science preferred)</dd>
+              <dt>Career</dt><dd>Staff nurse, midwife, community health worker</dd>
+            </dl>
+            <a href="#enquire" class="btn pg-btn w-100 mt-auto">Enquire about GNM</a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+     
+</section>
 
               <!-- End Programmes -->
 
