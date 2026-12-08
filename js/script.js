@@ -2323,9 +2323,10 @@ const facultyProfiles = [
     let frame = null;
     let lastTime = null;
     let modalActive = false;
-    const canMove = row => row.distance > 0 && row.visible && !row.hovered && !row.focused && !row.touching && !row.interacting &&
-      !motionPreference.matches && !document.hidden && !modalActive &&
-      !document.documentElement.classList.contains('motion-paused');
+    const STORY_AUTOPLAY = false; // set to true to bring auto-scroll back
+const canMove = row => STORY_AUTOPLAY && row.distance > 0 && row.visible && !row.hovered && !row.focused && !row.touching && !row.interacting &&
+  !motionPreference.matches && !document.hidden && !modalActive &&
+  !document.documentElement.classList.contains('motion-paused');
     const tick = time => {
       frame = null;
       const elapsed = lastTime === null ? 0 : Math.min((time - lastTime) / 1000, .05);
