@@ -182,106 +182,21 @@
               <!-- End Hero and Application Form -->
 
               <section aria-label="Apply for law admission" class="mobile-application-section" id="mobile-application" hidden=""></section>
-
+              <script>
+              
+                (function () {
+                  if (!window.matchMedia('(max-width: 899px)').matches) return;
+                  var panel = document.getElementById('apply');
+                  var mobile = document.getElementById('mobile-application');
+                  if (!panel || !mobile) return;
+                  mobile.append(panel);
+                  mobile.hidden = false;
+                })();
+              </script>
               <!-- industry integrated Learning -->
-              <!-- <section aria-labelledby="industry-title" class="industry section-space" id="industry">
-    <div class="content-width">
-     <div class="industry-heading">
-      <div>
-       <h2 id="industry-title">
-        NIMS Global
-        <br/>
-        <span>Industry Integrated</span>
-        Learning
-       </h2>
-       <p>Bridging academic excellence with real-world industry exposure to create future-ready global professionals.</p>
-      </div>
-      <img alt="Industry integrated learning at NIMS" class="industry-illustration" decoding="async" height="498" loading="lazy" src="images/from-classroom-to-corporate-careers.webp" width="1400"/>
-     </div>
-     <div aria-label="Industry learning partners" class="industry-partners">
-      <div>
-       <img alt="SAP" decoding="async" height="700" loading="lazy" src="images/sap-logo.webp" width="1400"/>
-       <span>
-        Marketing &
-        <br/>
-        Business Analytics
-       </span>
-      </div>
-      <div>
-       <img alt="KPMG" decoding="async" height="91" loading="lazy" src="images/recruiter-kpmg.webp" width="172"/>
-       <span>
-        FinTech &
-        <br/>
-        Finance
-       </span>
-      </div>
-      <div>
-       <img alt="EY" decoding="async" height="1144" loading="lazy" src="images/ey-logo.webp" width="1375"/>
-       <span>
-        Human Resources
-        <br/>
-        & Operations
-       </span>
-      </div>
-      <div>
-       <img alt="OM Logistics" decoding="async" height="700" loading="lazy" src="images/om-logistics-logo-with-tagline.webp" width="1400"/>
-       <span>
-        Logistics &
-        <br/>
-        Supply Chain
-       </span>
-      </div>
-     </div>
-     <ul aria-label="Industry integrated learning benefits" class="industry-benefit-cards" id="industry-benefits" tabindex="0">
-      <li class="industry-benefit-card">
-       <figure class="industry-benefit-photo">
-        <img alt="A student receiving a complimentary laptop" decoding="async" height="927" loading="lazy" src="images/laptop-handover-ceremony.webp" width="1697"/>
-       </figure>
-       <h3>Complimentary Laptop</h3>
-      </li>
-      <li class="industry-benefit-card">
-       <figure class="industry-benefit-photo">
-        <img alt="Students building interview and workplace skills" decoding="async" height="1024" loading="lazy" src="images/startup-team-brainstorming.webp" width="1536"/>
-       </figure>
-       <h3>Interview Preparation</h3>
-      </li>
-      <li class="industry-benefit-card">
-       <figure class="industry-benefit-photo">
-        <img alt="OM Logistics Supply Chain" class="industry-intern-logo" decoding="async" height="817" loading="lazy" src="images/om-logistics-supply-chain-logo.webp" width="1923"/>
-        <img alt="NIMS business student ready for an internship" class="industry-intern-portrait" decoding="async" height="1536" loading="lazy" src="images/admission-counsellor-student.webp" width="1024"/>
-       </figure>
-       <h3>Paid Internship In Top MNCs</h3>
-      </li>
-      <li class="industry-benefit-card">
-       <figure class="industry-benefit-photo">
-        <img alt="NIMS students collaborating in a professional workspace" decoding="async" height="1024" loading="lazy" src="images/industry-interview-preparation.webp" width="1536"/>
-       </figure>
-       <h3>Placement Opportunities</h3>
-      </li>
-      <li class="industry-benefit-card">
-       <figure class="industry-benefit-photo">
-        <img alt="NIMS student with industry certification and leading company logos" class="industry-certification" decoding="async" height="1024" loading="lazy" src="images/industry-certification-student.webp" width="1535"/>
-       </figure>
-       <h3>Industry Certifications</h3>
-      </li>
-      <!-- <li class="industry-benefit-card">
-       <figure class="industry-benefit-photo">
-        <img alt="Furnished student accommodation with beds, study desks and wardrobes" decoding="async" height="788" loading="lazy" src="images/campus-topaz-hostel-room.webp" width="1400"/>
-       </figure>
-       <h3>
-      Fully A/C Accommodation
-       </h3>
-      </li> 
-     </ul>
-     <div aria-label="Industry benefit navigation" class="industry-benefit-controls" hidden="" role="group">
-      <button aria-controls="industry-benefits" aria-label="Previous industry benefit" data-benefit-previous="" type="button">←</button>
-      <span>Explore benefits</span>
-      <button aria-controls="industry-benefits" aria-label="Next industry benefit" data-benefit-next="" type="button">→</button>
-     </div>
-    </div>
-   </section> -->
+              
 
-              <!-- End Industry Integrated Learning -->
+              
 
               <!-- Placement Highlights and Recruiters -->
               <section class="placements" id="placements">
@@ -2198,10 +2113,7 @@
         <input class="pg-toggle-input" type="checkbox" id="pg-more-bsc">
         <article class="card pg-card h-100">
           <div class="card-body p-4 d-flex flex-column">
-            <div class="d-flex justify-content-between align-items-start mb-3">
-              <span class="pg-icon" aria-hidden="true">🎓</span>
-              <span class="badge pg-level">Undergraduate</span>
-            </div>
+           
             <h3 class="h5 fw-bold mb-2">B.Sc. Nursing</h3>
             <p class="text-body-secondary small mb-3">Full nursing degree with clinical care, community health and hospital practice.</p>
             <div class="d-flex flex-wrap gap-2 mb-4">
@@ -2234,10 +2146,7 @@
         <input class="pg-toggle-input" type="checkbox" id="pg-more-npcc">
         <article class="card pg-card h-100">
           <div class="card-body p-4 d-flex flex-column">
-            <div class="d-flex justify-content-between align-items-start mb-3">
-              <span class="pg-icon" aria-hidden="true">🩺</span>
-              <span class="badge pg-level">Post Graduate</span>
-            </div>
+            
             <h3 class="h5 fw-bold mb-2">Nurse Practitioner in Critical Care <span class="fw-normal text-body-secondary">(NPCC)</span></h3>
             <p class="text-body-secondary small mb-3">Advanced training to manage critically ill patients in ICUs.</p>
             <div class="d-flex flex-wrap gap-2 mb-4">
@@ -2270,10 +2179,7 @@
         <input class="pg-toggle-input" type="checkbox" id="pg-more-gnm">
         <article class="card pg-card h-100">
           <div class="card-body p-4 d-flex flex-column">
-            <div class="d-flex justify-content-between align-items-start mb-3">
-              <span class="pg-icon" aria-hidden="true">🤱</span>
-              <span class="badge pg-level">Diploma</span>
-            </div>
+           
             <h3 class="h5 fw-bold mb-2">General Nursing &amp; Midwifery <span class="fw-normal text-body-secondary">(GNM)</span></h3>
             <p class="text-body-secondary small mb-3">Hands-on training in general nursing, midwifery and patient care.</p>
             <div class="d-flex flex-wrap gap-2 mb-4">

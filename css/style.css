@@ -3130,7 +3130,7 @@ dialog.law-event-dialog{width:min(1140px,calc(100vw - 40px));max-width:none;max-
    which made every card fall back to a long, non-sticky block on phones. */
 @media (max-width:900px){
  .law-stack{
-  --stack-h:calc(100svh - var(--sticky-cta-height,64px) - env(safe-area-inset-bottom,0px));
+  /* --stack-h:calc(100svh - var(--sticky-cta-height,64px) - env(safe-area-inset-bottom,0px)); */
   --mobile-card-h:calc(var(--stack-h) - 16px);
   position:relative;
  }
@@ -3198,6 +3198,16 @@ dialog.law-event-dialog{width:min(1140px,calc(100vw - 40px));max-width:none;max-
   scrollbar-width:thin;
   order:initial;
  }
+  #main-content .law-stack #law-activities-exposure .career-copy,
+  #main-content .law-stack .law-activity-copy{
+    overflow:hidden;  
+    overscroll-behavior:auto; 
+    touch-action:pan-y;  
+  }
+  #main-content .law-stack .industry-visit-gallery,
+  #main-content .law-stack .law-activity-gallery{
+    touch-action:pan-y;
+  }
  #main-content .law-stack #law-activities-exposure .industry-visit-heading,
  #main-content .law-stack .law-activity-copy h2{
   margin:0 0 clamp(10px,2svh,18px);
@@ -4272,7 +4282,7 @@ section.hero .hero-backdrop{
 
 
 
-
+/* 
 
 @media (max-width: 900px) {
 
@@ -4280,8 +4290,6 @@ section.hero .hero-backdrop{
     --stack-h: auto;
     --mobile-card-h: auto;
   }
-
-  /* sticky/fixed-height hatao */
   #main-content .law-stack > section:is(#law-exposure-section,
                                         #law-advocacy-and-parliament,
                                         #law-outreach-and-student-support,
@@ -4297,7 +4305,7 @@ section.hero .hero-backdrop{
     box-shadow: none;
   }
 
-  /* card: height auto, image upar aur text niche */
+  
   #main-content .law-stack #law-activities-exposure.career-row,
   #main-content .law-stack .law-activity-card {
     height: auto;
@@ -4306,7 +4314,7 @@ section.hero .hero-backdrop{
     overflow: hidden;
   }
 
-  /* gallery: fixed ratio, height auto */
+  
   #main-content .law-stack #law-activities-exposure .industry-visit-gallery,
   #main-content .law-stack .law-activity-gallery {
     height: auto;
@@ -4314,7 +4322,6 @@ section.hero .hero-backdrop{
     aspect-ratio: 4 / 3;
   }
 
-  /* text: ab andar scroll nahi, pura text dikhega, page scroll chalega */
   #main-content .law-stack #law-activities-exposure .career-copy,
   #main-content .law-stack .law-activity-copy {
     height: auto;
@@ -4323,4 +4330,4 @@ section.hero .hero-backdrop{
     overscroll-behavior: auto;
     justify-content: flex-start;
   }
-}
+} */
